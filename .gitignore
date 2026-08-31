@@ -42,3 +42,8 @@ docs/.sass-cache/
 docs/.jekyll-cache/
 docs/.jekyll-metadata
 docs/vendor/
+
+# Long-form drafting scratch space. Kept out of the repository deliberately:
+# this project ships skills, and prose drafts do not belong in it.
+# The rule stays so a stray local book/ folder cannot be committed by accident.
+book/
